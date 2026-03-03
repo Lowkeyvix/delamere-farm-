@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Delamere Farm — Products</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --green:#2e7d32;
+      --beige:#f5f5dc;
+      --white:#ffffff;
+      --shadow: 0 6px 18px rgba(0,0,0,0.08);
+      --radius:14px;
+    }
+    html { scroll-behavior: smooth; }
+    body{
+      margin:0;
+      font-family:'Poppins',sans-serif;
+      background:url('images/backgroundimage3.png') no-repeat center/cover;
+      color:#222;
+    }
+
+    /* header/nav */
+    header{
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(4px);
+      box-shadow: var(--shadow);
+      position: sticky;
+      top:0;
+      z-index:200;
+    }
+    nav{
+      max-width:1200px;
+      margin:0 auto;
+      display:flex;
+      gap:12px;
+      align-items:center;
+      justify-content:center;
+      padding:12px;
+    }
+    nav a{
+      text-decoration:none;
+      color:var(--green);
+      padding:10px 14px;
+      border-radius:20px;
+      font-weight:600;
+      transition: all .18s ease;
+    }
+    nav a:hover, nav a[aria-current="page"]{
+      background:var(--green);
+      color:var(--white);
+      transform: translateY(-2px);
+    }
+
+    /* page sections */
+    .section{
+      max-width:1200px;
+      margin:20px auto;
+      background: rgba(255,255,255,0.88);
+      border-radius:16px;
+      padding:28px;
+      box-shadow: var(--shadow);
+    }
+    h1,h2 { color:var(--green); text-align:center; margin:0 0 18px; }
+    h2 { margin-top: 18px; }
+
+    /* grid & cards */
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap:18px;
+      margin-top:14px;
+    }
+    .card{
+      background:#fff;
+      border-radius:12px;
+      padding:12px;
+      box-shadow: 0 4px 10px rgba(11,20,10,0.06);
+      text-align:center;
+      transition: transform .28s ease, box-shadow .28s ease;
+      opacity:0;
+      transform: translateY(22px);
+    }
+    .card.show{ opacity:1; transform: translateY(0); transition: all .7s cubic-bezier(.2,.9,.3,1); }
+    .card:hover{ transform: translateY(-6px); box-shadow: 0 10px 25px rgba(11,20,10,0.12); }
+    .card img{
+      width:100%;
+      height:180px;
+      object-fit:cover;
+      border-radius:10px;
+      display:block;
+      background:#f0f0f0; /* prevents dark/black look when missing */
+    }
+    .card h3{ margin:10px 0 6px; font-size:1.05rem; color:#1f3d1f; }
+    .card p{ margin:0; font-weight:600; color:var(--green); }
+
+    /* order & CTA */
+    .center { text-align:center; margin-top:18px; }
+    .btn{
+      display:inline-block;
+      background:var(--green);
+      color:var(--white);
+      padding:12px 18px;
+      border-radius:26px;
+      text-decoration:none;
+      font-weight:700;
+      transition: transform .18s ease, background .18s ease;
+    }
+    .btn:hover{ transform: translateY(-3px); background:#255227; }
+
+    /* terms */
+    .terms{
+      background:var(--beige);
+      padding:18px;
+      border-radius:12px;
+      margin:20px auto;
+      max-width:1000px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+      color:#2b3b2b;
+      line-height:1.6;
+    }
+    .terms h3{ color:var(--green); margin-top:0; text-align:center; }
+
+    /* footer */
+    footer{ text-align:center; color:#fff; padding:18px; background:rgba(0,0,0,0.2); margin-top:18px; }
+
+    /* accessibility / spacing for older users */
+    @media(min-width:900px){
+      .section{ padding:36px; }
+      .card img{ height:200px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav role="navigation" aria-label="Main navigation">
+      <a href="index.html" aria-current="false">🏠 Home</a>
+      <a href="products.html" aria-current="page">🛒 Products</a>
+      <a href="milk.html" aria-current="false">🥛 Dairy</a>
+      <a href="contact.html" aria-current="false">📞 Contact</a>
+    </nav>
+  </header>
+
+  <!-- ANIMALS -->
+  <section class="section" aria-labelledby="animals-title">
+    <h1 id="animals-title">Animals</h1>
+
+    <!-- Cows -->
+    <h2>Cows</h2>
+    <div class="grid" id="cows-grid">
+      <div class="card">
+        <img src="images/first-timers-pure-freshian.png" alt="First Timers Pure Freshian" loading="lazy">
+        <h3>First Timers Pure Freshian</h3><p>KSh 105,000</p>
+      </div>
+
+      <div class="card">
+        <img src="images/pure-jersey-heifers.png" alt="Pure Jersey Heifers" loading="lazy">
+        <h3>Pure Jersey Heifers</h3><p>KSh 75,000</p>
+      </div>
+
+      <div class="card">
+        <img src="images/pure-aryshire-incalf-heifer.png" alt="Pure Aryshire Incalf Heifer" loading="lazy">
+        <h3>Pure Aryshire Incalf Heifer</h3><p>KSh 105,000</p>
+      </div>
+
+      <div class="card">
+        <img src="images/matured-red-pure-aryshire-breed.png" alt="Matured Red Pure Aryshire Breed" loading="lazy">
+        <h3>Matured Red Pure Aryshire Breed</h3><p>KSh 65,000</p>
+      </div>
+
+      <div class="card">
+        <img src="images/2-months-incalf-heifer.png" alt="2 Month Old Incalf Heifer" loading="lazy">
+        <h3>2 Month Old Incalf Heifer</h3><p>KSh 65,000</p>
+      </div>
+
+      <div class="card">
+        <img src="images/dairy-pedigree-calves-3-4-month-old.png" alt="Dairy Pedigree Calf 3-4 Months" loading="lazy">
+        <h3>Dairy Pedigree Calf (3-4 Months)</h3><p>KSh 12,000</p>
+      </div>
+
+      <div class="card">
+        <img src="images/dairy-pedigree-calves-4-5-months.png" alt="Dairy Pedigree Calf 4-5 Months" loading="lazy">
+        <h3>Dairy Pedigree Calf (4-5 Months)</h3><p>KSh 15,000</p>
+      </div>
+
+      <div class="card">
+        <img src="images/dairy-pedigree-calves-5-6-months.png" alt="Dairy Pedigree Calf 5-6 Months" loading="lazy">
+        <h3>Dairy Pedigree Calf (5-6 Months)</h3><p>KSh 20,000</p>
+      </div>
+
+      <div class="card">
+        <img src="images/dairy-pedigree-calves-7-8-months.png" alt="Dairy Pedigree Calf 7-8 Months" loading="lazy">
+        <h3>Dairy Pedigree Calf (7-8 Months)</h3><p>KSh 25,000</p>
+      </div>
+
+      <div class="card">
+        <img src="images/freshian-holstein-8-months-old.png" alt="Freshian Holstein 8 Months" loading="lazy">
+        <h3>Freshian Holstein (8 Months)</h3><p>KSh 15,000</p>
+      </div>
+
+      <div class="card">
+        <img src="images/freshian-holstein-lactating.png" alt="Freshian Holstein Lactating" loading="lazy">
+        <h3>Freshian Holstein Lactating</h3><p>KSh 125,000</p>
+      </div>
+
+      <div class="card">
+        <img src="images/pure-freshian-lactating.png" alt="Pure Freshian Lactating" loading="lazy">
+        <h3>Pure Freshian Lactating</h3><p>KSh 105,000</p>
+      </div>
+
+      <!-- NEW PRODUCT -->
+      <div class="card">
+        <img src="images/lactating-pure-aryshire.png" alt="Lactating Pure Aryshire" loading="lazy">
+        <h3>Lactating Pure Aryshire</h3><p>KSh 150,000</p>
+      </div>
+    </div>
+
+    <!-- Goats -->
+    <h2 style="margin-top:28px;">Goats (German Alpine Breed)</h2>
+    <div class="grid" id="goats-grid">
+      <div class="card">
+        <img src="images/male-pure-alpine-breed-goat.png" alt="Male German Alpine Goat" loading="lazy">
+        <h3>Male</h3><p>KSh 10,000</p>
+      </div>
+
+      <div class="card">
+        <img src="images/lactating-mother-pure-alpine-breed-goat.png" alt="Female Lactating Goat" loading="lazy">
+        <h3>Female Lactating</h3><p>KSh 15,500</p>
+      </div>
+
+      <div class="card">
+        <img src="images/female-pure-alpine-breed-goat.png" alt="Female German Alpine Goat" loading="lazy">
+        <h3>Female</h3><p>KSh 13,500</p>
+      </div>
+
+      <div class="card">
+        <img src="images/kids-pure-alpine-breed-goat.png" alt="Goat Kids" loading="lazy">
+        <h3>Kids</h3><p>KSh 4,500 – 7,500 (Contact Us)</p>
+      </div>
+    </div>
+
+    <!-- Sheep -->
+    <h2 style="margin-top:28px;">Sheep (Dopper)</h2>
+    <div class="grid" id="sheep-grid">
+      <div class="card">
+        <img src="images/dopper-sheep-lambs.png" alt="Dopper Sheep Lambs" loading="lazy">
+        <h3>Dopper Sheep Lambs</h3><p>KSh 5,500</p>
+      </div>
+
+      <div class="card">
+        <img src="images/dopper-sheep-matured-adults.png" alt="Dopper Sheep Matured Adults" loading="lazy">
+        <h3>Dopper Sheep Matured Adults</h3><p>KSh 15,000</p>
+      </div>
+    </div>
+
+    <!-- Chicken -->
+    <h2 style="margin-top:28px;">Chicken</h2>
+    <div class="grid" id="chicken-grid">
+      <div class="card">
+        <img src="images/kienyeji-chickens.png" alt="Kienyeji Chickens" loading="lazy">
+        <h3>Kienyeji Chicken (6 months — Layers)</h3><p>KSh 500 (Offer)</p>
+      </div>
+    </div>
+
+    <div class="center">
+      <a class="btn" href="milk.html" aria-label="Explore dairy products">🥛 Explore Our Dairy Products</a>
+    </div>
+  </section>
+
+  <!-- ANIMAL FEEDS -->
+  <section class="section" aria-labelledby="feeds-title">
+    <h1 id="feeds-title">Animal Feeds</h1>
+    <p style="text-align:center; font-style:italic; margin-top:8px;">Comfort in every bite.</p>
+
+    <div class="grid" id="feeds-grid">
+      <div class="card">
+        <img src="images/bomer-rhodes-hay.png" alt="Boma Rhodes Hay" loading="lazy">
+        <h3>Boma Rhodes Hay</h3><p>KSh 150 / bale</p>
+      </div>
+
+      <div class="card">
+        <img src="images/wheat-straw.png" alt="Wheat Straw" loading="lazy">
+        <h3>Wheat Straw</h3><p>KSh 100 / bale</p>
+      </div>
+
+      <div class="card">
+        <img src="images/boma-rhodes-seeds.png" alt="Boma Rhodes Seeds" loading="lazy">
+        <h3>Boma Rhodes Seeds</h3><p>KSh 350 / kg</p>
+      </div>
+
+      <div class="card">
+        <img src="images/lucerne-hay.png" alt="Lucerne Hay" loading="lazy">
+        <h3>Lucerne Hay</h3><p>KSh 300 / bale</p>
+      </div>
+
+      <div class="card">
+        <img src="images/lucerne-seeds.png" alt="Lucerne Seeds" loading="lazy">
+        <h3>Lucerne Seeds</h3><p>KSh 900 / kg</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER -->
+  <section class="section" aria-labelledby="order-title" style="text-align:center;">
+    <h2 id="order-title">Order Now</h2>
+    <p>All orders are processed via WhatsApp. Click below to chat with our sales team.</p>
+    <a class="btn" href="https://wa.me/254785646482" target="_blank" rel="noopener noreferrer" aria-label="Order via WhatsApp">📲 Order via WhatsApp</a>
+  </section>
+
+  <!-- TERMS -->
+  <section class="terms" aria-labelledby="terms-title">
+    <h3 id="terms-title">Terms and Conditions</h3>
+    <p><strong>Farm Visits:</strong><br>Farm visits are allowed only on <strong>Mondays</strong> and <strong>Fridays</strong>.<br>Every visitor must pay a <strong>KSh 3,000 gate permit fee</strong> before entry.</p>
+    <p><strong>Order Payment:</strong><br>Orders require a <strong>50% deposit</strong> payment at the time of placing the order.<br>The remaining balance must be cleared before delivery or pick-up.</p>
+  </section>
+
+ 
+  <script>
+    // reveal-on-scroll for cards
+    const revealCards = () => {
+      const cards = document.querySelectorAll('.card');
+      const trigger = window.innerHeight * 0.92;
+      cards.forEach(c => {
+        const top = c.getBoundingClientRect().top;
+        if (top < trigger) c.classList.add('show');
+      });
+    };
+    window.addEventListener('scroll', revealCards);
+    window.addEventListener('load', revealCards);
+    revealCards();
+  </script>
+</body>
+</html>

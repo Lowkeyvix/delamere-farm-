@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Delamere Farm — Homepage</title>
+  <meta name="description" content="Delamere Farm official homepage with slogan, history, photo gallery, and product links." />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: 'Poppins', Arial, sans-serif; line-height: 1.7; color: #1a1a1a; background: #ffffff; }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; }
+
+    :root {
+      --green: #2e7d32;
+      --beige: #f5f5dc;
+      --white: #ffffff;
+      --shadow: 0 6px 18px rgba(0,0,0,0.1);
+      --radius: 12px;
+      --transition: all 0.3s ease;
+      --container: 1200px;
+    }
+
+    .container { width: min(var(--container), calc(100% - 2rem)); margin-inline: auto; }
+    .section { padding: 70px 0; }
+    .section h2 { font-size: clamp(1.6rem, 1.2rem + 1vw, 2.2rem); margin: 0 0 20px; text-align: center; color: var(--green); }
+    .section p.lead { color: #555; margin: 0 0 32px; text-align: center; }
+
+    /* ========= NAV ========= */
+    nav { background: var(--white); box-shadow: var(--shadow); position: sticky; top: 0; z-index: 100; }
+    nav ul { margin: 0; padding: 0; display: flex; justify-content: center; list-style: none; }
+    nav li { margin: 0 15px; }
+    nav a { display: block; padding: 15px; color: var(--green); font-weight: 600; transition: var(--transition); }
+    nav a:hover { color: #1a1a1a; }
+
+    /* ========= HERO ========= */
+    header.hero { position: relative; background: url('images/backgroundimage2.png') no-repeat center/cover; color: var(--white); text-align: center; padding: 100px 20px; }
+    header.hero::after { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,0.45); }
+    .hero-inner { position: relative; z-index: 2; max-width: 800px; margin: auto; }
+    .hero-inner .logo { width: 80px; height: 80px; margin: auto; margin-bottom: 20px; }
+    .hero-inner h1 { font-size: 2.5rem; margin: 10px 0; font-weight: 700; }
+    .hero-inner p.slogan { font-size: 1.2rem; font-style: italic; margin-bottom: 20px; }
+
+    /* ========= ABOUT ========= */
+    .about { background: var(--beige); border-radius: var(--radius); box-shadow: var(--shadow); padding: 40px; }
+    .about p { color: #333; text-align: center; }
+    .about ul { margin: 20px auto; display: inline-block; text-align: left; color: #444; }
+
+    /* ========= GALLERY ========= */
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .gallery-grid figure { position: relative; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); cursor: pointer; }
+    .gallery-grid img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+    .gallery-grid figure:hover img { transform: scale(1.05); }
+
+    /* Lightbox */
+    .lightbox { display: none; position: fixed; z-index: 1000; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); justify-content: center; align-items: center; }
+    .lightbox img { max-width: 90%; max-height: 80%; border-radius: var(--radius); box-shadow: var(--shadow); }
+    .lightbox:target { display: flex; }
+
+    /* ========= CTA ========= */
+    footer.cta { background: var(--green); color: var(--white); text-align: center; padding: 50px 20px; }
+    .cta-btn { display: inline-block; padding: 15px 30px; background: var(--white); color: var(--green); border-radius: 999px; font-weight: 600; transition: var(--transition); box-shadow: var(--shadow); }
+    .cta-btn:hover { background: var(--beige); transform: translateY(-3px); }
+
+    /* ========= COPYRIGHT ========= */
+    footer.copyright { background: #1a1a1a; color: #f0f0f0; text-align: center; padding: 15px; font-size: 0.9rem; }
+
+    /* ========= Animations ========= */
+    .fade-in { animation: fadeIn 1.2s ease-in-out both; }
+    @keyframes fadeIn { from {opacity:0; transform: translateY(20px);} to {opacity:1; transform: translateY(0);} }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-inner fade-in">
+      <img src="images/logo.png" alt="Delamere Farm Logo" class="logo" />
+      <h1>Delamere Farm</h1>
+      <p class="slogan">Trusted Sources for Quality Animals and Animal Feeds</p>
+      <p>Located in Nakuru County, Delamere Farm continues the legacy of agricultural innovation pioneered by the Delamere family.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section about">
+      <div class="container">
+        <h2>Our Story</h2>
+        <p>Founded over a century ago, Delamere Farm has grown into one of the leading providers of quality animals and animal feeds in Kenya. With a commitment to excellence and innovation, the farm has balanced modern farming with sustainable practices to serve communities across the country.</p>
+        <ul>
+          <li>Top-tier product quality</li>
+          <li>Responsive customer support</li>
+          <li>On-time delivery</li>
+          <li>Sustainable farming methods</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <h2>Photo Gallery</h2>
+        <p class="lead">A quick look at our livestock and farm.</p>
+        <div class="gallery-grid">
+          <figure><a href="#img1"><img src="images/cow1.png" alt="Cow 1"></a></figure>
+          <figure><a href="#img2"><img src="images/cow2.png" alt="Cow 2"></a></figure>
+          <figure><a href="#img3"><img src="images/cow3.png" alt="Cow 3"></a></figure>
+          <figure><a href="#img4"><img src="images/goat2.png" alt="Goat 2"></a></figure>
+          <figure><a href="#img5"><img src="images/goat3.png" alt="Goat 3"></a></figure>
+          <figure><a href="#img6"><img src="images/kienyeji-chicken.png" alt="Kienyeji Chicken"></a></figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightboxes -->
+  <div id="img1" class="lightbox"><a href="#gallery"><img src="images/cow1.png" alt="Cow 1"></a></div>
+  <div id="img2" class="lightbox"><a href="#gallery"><img src="images/cow2.png" alt="Cow 2"></a></div>
+  <div id="img3" class="lightbox"><a href="#gallery"><img src="images/cow3.png" alt="Cow 3"></a></div>
+  <div id="img4" class="lightbox"><a href="#gallery"><img src="images/goat2.png" alt="Goat 2"></a></div>
+  <div id="img5" class="lightbox"><a href="#gallery"><img src="images/goat3.png" alt="Goat 3"></a></div>
+  <div id="img6" class="lightbox"><a href="#gallery"><img src="images/kienyeji-chicken.png" alt="Kienyeji Chicken"></a></div>
+
+  <footer class="cta">
+    <p>Ready to explore what we offer?</p>
+    <a href="products.html" class="cta-btn">View Our Products</a>
+  </footer>
+
+
+</body>
+</html>

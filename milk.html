@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delamere Farm - Milk Production</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: url('images/backgroundimage3.png') no-repeat center center/cover;
+      color: #333;
+    }
+    header, footer {
+      text-align: center;
+      padding: 1rem;
+      background: rgba(255, 255, 255, 0.9);
+    }
+    header nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+    }
+    header nav a {
+      text-decoration: none;
+      color: #2f6d31;
+      font-weight: 600;
+    }
+    .hero {
+      text-align: center;
+      padding: 4rem 1rem;
+      background: rgba(47,109,49,0.8);
+      color: #fff;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .section {
+      padding: 2rem 1rem;
+      background: rgba(255,255,255,0.9);
+      margin: 1rem auto;
+      border-radius: 15px;
+      max-width: 1200px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1rem;
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    thead {
+      background: #2f6d31;
+      color: #fff;
+    }
+    th, td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+    tr:hover {
+      background: #f0f5f0;
+    }
+    .table-section {
+      background: #f3e9d2;
+      font-weight: bold;
+      text-align: center;
+    }
+    .btn {
+      display: inline-block;
+      background: #2f6d31;
+      color: #fff;
+      padding: 0.8rem 1.2rem;
+      margin: 2rem auto;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+    .btn:hover {
+      background: #255227;
+    }
+    footer {
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="images/logo.png" alt="Delamere Farm Logo" style="max-height:50px;">
+    <nav>
+      <ul>
+        <li><a href="index.html">🏠 Home</a></li>
+        <li><a href="products.html">🛒 Products</a></li>
+        <li><a href="#contact">📞 Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Milk Production</h1>
+    <p>Discover our cows' and goats' daily milk production.</p>
+  </section>
+
+  <section class="section">
+    <h2 style="text-align:center; color:#2f6d31;">Daily Milk Production</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Type</th>
+          <th>Price</th>
+          <th>Milk Production/Day</th>
+          <th>Notes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td colspan="4" class="table-section">Pedigree Dairy Calves</td></tr>
+        <tr><td>3-4 months</td><td>KSh 12,000</td><td>N/A</td><td>Calf</td></tr>
+        <tr><td>4-5 months</td><td>KSh 15,000</td><td>N/A</td><td>Calf</td></tr>
+        <tr><td>5-6 months</td><td>KSh 20,000</td><td>N/A</td><td>Incalf</td></tr>
+        <tr><td>7-8 months</td><td>KSh 25,000</td><td>N/A</td><td>Pre-breeding stage</td></tr>
+
+        <tr><td colspan="4" class="table-section">Lactating Dairy Cows</td></tr>
+        <tr><td>Lactating Mother</td><td>KSh 130,000</td><td>30-35 Litres</td><td>High yield – ready for production</td></tr>
+
+        <tr><td colspan="4" class="table-section">Dairy Goats</td></tr>
+        <tr><td>Female Goat</td><td>KSh 13,500</td><td>2-3 Litres</td><td>For milk production</td></tr>
+        <tr><td>Male Goat</td><td>KSh 10,000</td><td>Breeding</td><td>-</td></tr>
+        <tr><td>Goat Kids</td><td>KSh 4,500–7,500</td><td>N/A</td><td>Young, future breeding</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="section" style="text-align:center;">
+    <a href="products.html" class="btn">← Back to Products</a>
+  </section>
+
+
+
+</body>
+</html>

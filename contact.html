@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Delamere Farm — Contact</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --green:#2e7d32;
+      --beige:#f5f5dc;
+      --white:#ffffff;
+      --ink:#1a1a1a;
+      --shadow: 0 8px 24px rgba(2,6,23,0.08);
+      --radius:14px;
+      --container:1100px;
+    }
+
+    html { scroll-behavior: smooth; }
+    body{
+      margin:0;
+      font-family: 'Poppins', Arial, sans-serif;
+      background: url('images/backgroundimage3.png') no-repeat center/cover;
+      color:var(--ink);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    /* header / nav */
+    header{
+      position: sticky;
+      top:0;
+      z-index:200;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(4px);
+      box-shadow: var(--shadow);
+    }
+    nav{
+      max-width:var(--container);
+      margin:0 auto;
+      display:flex;
+      gap:12px;
+      align-items:center;
+      justify-content:center;
+      padding:12px;
+    }
+    nav a{
+      text-decoration:none;
+      color:var(--green);
+      padding:10px 14px;
+      border-radius:20px;
+      font-weight:600;
+      transition: all .18s ease;
+    }
+    nav a[aria-current="page"], nav a:hover{
+      background:var(--green);
+      color:var(--white);
+      transform: translateY(-2px);
+    }
+
+    /* main container */
+    .container{
+      max-width:var(--container);
+      margin:28px auto;
+      padding:0 18px 48px;
+    }
+
+    h1, h2 { color:var(--green); text-align:center; margin:0 0 12px; }
+    .lead { color:#465056; text-align:center; margin-bottom:18px; }
+
+    /* card */
+    .card{
+      background: rgba(255,255,255,0.96);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding:22px;
+      margin-bottom:20px;
+    }
+
+    /* contact grid */
+    .contact-grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:18px;
+    }
+    @media(min-width:900px){
+      .contact-grid{ grid-template-columns: 1fr 480px; align-items:start; }
+    }
+
+    .contact-item p{ margin:10px 0; font-size:1.02rem; color:#2f3f30; }
+    .contact-item a { color:var(--green); font-weight:600; text-decoration:none; }
+
+    /* form */
+    form { display:flex; flex-direction:column; gap:12px; }
+    input, textarea {
+      padding:12px 14px;
+      border-radius:10px;
+      border:1px solid #e1e1e1;
+      font-size:1rem;
+      outline:none;
+    }
+    textarea { min-height:120px; resize:vertical; }
+    .form-note { font-size:0.9rem; color:#5b6a5b; margin-top:8px; }
+
+    /* buttons */
+    .btn {
+      display:inline-block;
+      background:var(--green);
+      color:var(--white);
+      padding:12px 18px;
+      border-radius:26px;
+      font-weight:700;
+      text-decoration:none;
+      border:none;
+      cursor:pointer;
+      transition: transform .18s ease, background .18s ease;
+    }
+    .btn:hover { transform: translateY(-3px); background:#255227; }
+
+    /* social */
+    .social {
+      display:flex;
+      gap:12px;
+      justify-content:center;
+      margin-top:12px;
+      flex-wrap:wrap;
+    }
+    .social a{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:10px 14px;
+      border-radius:12px;
+      background: rgba(255,255,255,0.95);
+      color:var(--green);
+      font-weight:700;
+      text-decoration:none;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+      transition: all .18s ease;
+    }
+    .social a:hover { background:var(--green); color:var(--white); transform: translateY(-3px); }
+
+    /* terms */
+    .terms { background:var(--beige); padding:16px; border-radius:10px; color:#2b3b2b; line-height:1.6; margin-top:12px; }
+
+    /* footer */
+    footer{
+      text-align:center;
+      padding:14px;
+      color:#fff;
+      background: rgba(0,0,0,0.22);
+      margin-top:18px;
+    }
+
+    /* accessibility spacing */
+    @media(min-width:900px){
+      .card { padding:28px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav role="navigation" aria-label="Main nav">
+      <a href="index.html" aria-current="false">🏠 Home</a>
+      <a href="products.html" aria-current="false">🛒 Products</a>
+      <a href="milk.html" aria-current="false">🥛 Dairy</a>
+      <a href="contact.html" aria-current="page">📞 Contact</a>
+    </nav>
+  </header>
+
+  <main class="container" role="main">
+    <h1>Contact Delamere Farm</h1>
+    <p class="lead">Questions, orders, or feedback — we're here to help.</p>
+
+    <!-- Contact info + quick message -->
+    <section class="card" aria-labelledby="contact-card">
+      <div class="contact-grid">
+        <div class="contact-item" id="contact-card">
+          <h2>Get in touch</h2>
+          <p><strong>Location:</strong> Nakuru County, Naivasha</p>
+          <p><strong>Phone:</strong> <a href="tel:+254785646482">+254 785 646 482</a></p>
+          <p><strong>Email:</strong> <a href="mailto:farmnaivashadelamere@gmail.com">farmnaivashadelamere@gmail.com</a></p>
+          <p><strong>WhatsApp:</strong> <a class="btn" href="https://wa.me/254785646482?text=Hello%20Delamere%20Farm%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer">📲 Chat on WhatsApp</a></p>
+          <p class="form-note">Phone/WhatsApp best for orders — we reply quickly during business hours.</p>
+        </div>
+
+        <div aria-labelledby="quick-message-title">
+          <h2 id="quick-message-title" style="margin-top:0;">Quick Message</h2>
+
+          <!-- Replace action with your Formspree endpoint to receive into farmnaivashadelamere@gmail.com -->
+          <!-- Example: action="https://formspree.io/f/mnqeyxyz" -->
+          <form action="https://formspree.io/f/your-form-id" method="POST">
+            <input type="text" name="name" placeholder="Your name" required />
+            <input type="email" name="email" placeholder="Your email" required />
+            <textarea name="message" placeholder="Your message / inquiry" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+
+          <p class="form-note">Tip: To have messages emailed to <strong>farmnaivashadelamere@gmail.com</strong> sign up on Formspree and replace the form action above with your unique Formspree URL.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feedback -->
+    <section class="card" aria-labelledby="feedback-card">
+      <h2 id="feedback-card">Customer Feedback</h2>
+      <p class="lead" style="margin-bottom:10px;">Tell us about your experience — we read every submission.</p>
+
+      <!-- Feedback form; same Formspree placeholder -->
+      <form action="https://formspree.io/f/your-form-id" method="POST" style="max-width:760px;margin:0 auto;">
+        <input type="text" name="name" placeholder="Your name" required />
+        <textarea name="feedback" placeholder="Your feedback" required></textarea>
+        <button type="submit" class="btn">Submit Feedback</button>
+      </form>
+    </section>
+
+    <!-- Socials -->
+    <section class="card" aria-labelledby="socials-card">
+      <h2 id="socials-card">Connect With Us</h2>
+      <div class="social" role="list">
+        <a href="https://facebook.com/groups/521212966791442/" target="_blank" rel="noopener noreferrer" aria-label="Delamere Farm Facebook group">
+          Facebook
+        </a>
+        <a href="https://youtube.com/@delamerefarm_ke?si=YfUhcLhpZnTDxhNM" target="_blank" rel="noopener noreferrer" aria-label="Delamere Farm YouTube channel">
+          YouTube
+        </a>
+        
+      </div>
+    </section>
+
+    <!-- Terms reminder -->
+    <section class="card terms" aria-labelledby="terms-card">
+      <h2 id="terms-card">Terms &amp; Conditions (Reminder)</h2>
+      <p><strong>Farm Visits:</strong> Farm visits are allowed only on <strong>Mondays</strong> and <strong>Fridays</strong>. Every visitor must pay a <strong>KSh 10,000  fee</strong> before entry.</p>
+      <p><strong>Order Payment:</strong> Orders require a <strong>50% deposit</strong> payment at the time of placing the order. The remaining balance must be cleared before delivery or pick-up.</p>
+    </section>
+  </main>
+
+
+</body>
+</html>
